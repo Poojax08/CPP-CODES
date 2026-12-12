@@ -1,53 +1,43 @@
-#include &lt;iostream&gt;
-#include &lt;string&gt;
+#include <iostream>
+#include <string>
 using namespace std;
-
 class Student
 {
 private:
 int rollNumber;
 string name;
 float marks;
-
 public:
-void accept()
 {
-cout &lt;&lt; &quot;Enter Roll Number: &quot;;
-cin &gt;&gt; rollNumber;
-
-cout &lt;&lt; &quot;Enter Name: &quot;;
+void accept()
+cout << "Enter Roll Number: ";
+cin >> rollNumber;
+cout << "Enter Name: ";
 cin.ignore();
 getline(cin, name);
-
-cout &lt;&lt; &quot;Enter Marks: &quot;;
-cin &gt;&gt; marks;
+cout << "Enter Marks: ";
+cin >> marks;
 }
-
 void calculateResult()
 {
-if (marks &gt;= 40)
-cout &lt;&lt; &quot;Result: Pass&quot; &lt;&lt; endl;
+if (marks >= 40)
+cout << "Result: Pass" << endl;
 else
-cout &lt;&lt; &quot;Result: Fail&quot; &lt;&lt; endl;
+cout << "Result: Fail" << endl;
 }
-
 void display()
 {
-cout &lt;&lt; &quot;\n--- Student Details ---&quot; &lt;&lt; endl;
-cout &lt;&lt; &quot;Roll Number: &quot; &lt;&lt; rollNumber &lt;&lt; endl;
-cout &lt;&lt; &quot;Name: &quot; &lt;&lt; name &lt;&lt; endl;
-cout &lt;&lt; &quot;Marks: &quot; &lt;&lt; marks &lt;&lt; endl;
-
+cout << "\n--- Student Details ---" << endl;
+cout << "Roll Number: " << rollNumber << endl;
+cout << "Name: " << name << endl;
+cout << "Marks: " << marks << endl;
 calculateResult();
 }
 };
-
 int main()
 {
 Student s;
-
 s.accept();
 s.display();
-
-return 0;
 }
+return 0;
